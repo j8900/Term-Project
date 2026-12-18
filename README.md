@@ -1,6 +1,6 @@
-# termp
+# Term Project
 
-Kotlin과 Firebase로 만든 Android 커뮤니티 앱입니다. 로그인·회원가입, 게시판, 댓글, 학과 공지사항 조회, 마이페이지 기능을 제공합니다. 부산대학교 컴퓨터공학과(cse.pusan.ac.kr) 공지사항을 가져와 보여줍니다.
+Kotlin과 Firebase로 개발한 학과 전용 커뮤니티 애플리케이션입니다.
 
 ## 기능
 
@@ -58,11 +58,3 @@ app/src/main/java/com/example/termp/
 └─ MyDatabaseHelper.kt      로컬 SQLite 헬퍼
 ```
 
-## 실행 방법
-
-1. Android Studio에서 프로젝트를 엽니다.
-2. [Firebase 콘솔](https://console.firebase.google.com)에서 프로젝트를 만들고 **Authentication(이메일/비밀번호)**, **Realtime Database**, **Storage**를 활성화합니다.
-3. 패키지명 `com.example.termp`로 Android 앱을 등록한 뒤 `google-services.json`을 내려받아 `app/` 폴더에 넣습니다. (저장소에는 예시 파일 `app/google-services.json.example`만 포함되어 있습니다.)
-4. 앱을 빌드해 에뮬레이터나 기기에서 실행합니다.
-
-> `google-services.json`은 API 키를 포함하므로 `.gitignore`로 저장소에서 제외되어 있습니다.
