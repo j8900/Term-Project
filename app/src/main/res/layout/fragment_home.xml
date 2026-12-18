@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="1dp"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:background="@color/myBlue"
+                        android:layout_marginBottom="10dp"
+                        android:layout_height="3dp">
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:background="@drawable/background_radius"
+                        android:layout_margin="10dp"
+                        android:backgroundTint="@color/myBlue"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+                            <ImageView
+                                android:layout_marginTop="20dp"
+                                android:layout_marginLeft="20dp"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:src="@drawable/quickicon"/>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="바로가기"
+                                android:layout_marginTop="23dp"
+                                android:layout_marginLeft="20dp"
+                                android:textStyle="bold"
+                                android:textSize="20sp"
+                                android:textColor="@color/black"/>
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_margin="10dp"
+                            android:layout_width="match_parent"
+                            android:background="@drawable/background_radius"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="100dp">
+
+                                <ImageView
+                                    android:id="@+id/logout"
+                                    android:layout_width="80dp"
+                                    android:layout_marginTop="8dp"
+                                    android:layout_height="70dp"
+                                    android:layout_weight="1"
+                                    android:src="@drawable/logouticon" />
+
+                                <ImageView
+                                    android:id="@+id/boardwrite"
+                                    android:layout_width="80dp"
+                                    android:layout_marginTop="7dp"
+                                    android:layout_marginLeft="8dp"
+                                    android:layout_height="73dp"
+                                    android:layout_weight="1"
+                                    android:src="@drawable/writeicon" />
+
+                                <ImageView
+                                    android:layout_width="80dp"
+                                    android:layout_marginTop="2dp"
+
+                                    android:layout_height="90dp"
+                                    android:layout_weight="1"
+                                    android:src="@drawable/infoupdateicon" />
+
+
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:gravity="center"
+                                    android:textColor="@color/black"
+                                    android:text="로그아웃" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:gravity="center"
+                                    android:textColor="@color/black"
+                                    android:text="게시글 작성" />
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:gravity="center"
+                                    android:textColor="@color/black"
+                                    android:text="내 정보 수정" />
+                            </LinearLayout>
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:background="@color/myBlue"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:layout_height="3dp">
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_margin = "10dp"
+                        android:backgroundTint="@color/myBlue"
+                        android:background="@drawable/background_radius"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+                            <ImageView
+                                android:layout_marginTop="20dp"
+                                android:layout_marginLeft="20dp"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:src="@drawable/recenticon"/>
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="최신글"
+                                android:layout_marginTop="23dp"
+                                android:layout_marginLeft="20dp"
+                                android:textStyle="bold"
+                                android:textSize="20sp"
+                                android:textColor="@color/black"/>
+                            <TextView
+                                android:id="@+id/moreboard"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="더보기"
+                                android:textSize="20dp"
+                                android:textStyle="bold"
+                                android:layout_marginTop="25dp"
+                                android:layout_marginLeft="165dp"/>
+                        </LinearLayout>
+                        <ListView
+                            android:background="@drawable/background_radius"
+                            android:layout_margin="15dp"
+                            android:id="@+id/boardListView"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="70dp" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="3dp"
+                app:layout_constraintBottom_toTopOf="@+id/linearLayout4">
+
+                <LinearLayout
+                    android:background="@color/myBlue"
+                    android:layout_width="match_parent"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent"/>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent"/>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent"/>
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_weight="1"
+                    android:layout_height="match_parent"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/linearLayout4"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:background="@color/white"
+                app:layout_constraintBottom_toBottomOf="parent">
+
+                <ImageView
+                    android:id="@+id/homeTap"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:src="@drawable/homeicon" />
+
+                <ImageView
+                    android:id="@+id/noticeTap"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:src="@drawable/noticeicon" />
+
+                <ImageView
+                    android:id="@+id/boardTap"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:src="@drawable/boardicon" />
+
+                <ImageView
+                    android:id="@+id/userTap"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:src="@drawable/mypageicon" />
+
+
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+</layout>

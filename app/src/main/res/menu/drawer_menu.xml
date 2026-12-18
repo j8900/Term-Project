@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_edit"
+        android:icon="@drawable/editicon"
+        android:title="게시글 수정" />
+    <item
+        android:id="@+id/nav_delete"
+        android:icon="@drawable/deleteicon"
+        android:title="게시글 삭제" />
+</menu>
